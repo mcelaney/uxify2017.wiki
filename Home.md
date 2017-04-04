@@ -1,5 +1,5 @@
 # Design Systems
-
+There are a ton of ways to document the various things that can go in to the design process.  I highly recommend [Atomic Design](http://atomicdesign.bradfrost.com/) by Brad Frost for an overview of what tools you should be looking at. Even if you use a framework (Bootstrap, Foundation, etc) consider using something like [Pattern Lab](http://patternlab.io/)
 
 # Visual Regression Testing
 CSS Tricks.com has a couple [guest](https://css-tricks.com/visual-regression-testing-with-phantomcss/) [posts](https://css-tricks.com/automating-css-regression-testing/) that do a great job of explaining the concept.  Personally I'm a fan of [PhantomCSS](https://github.com/Huddle/PhantomCSS) because it's easy to set up. I highly recommend using it in tandem with something like [PatternLab](http://patternlab.io/) and testing against a prepared environment so that dynamic content doesn't throw false positives.
