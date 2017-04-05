@@ -1,3 +1,6 @@
+# A/B Testing
+I've been on teams which have used [Monetate](http://www.monetate.com/) and [Optimizely](https://www.optimizely.com/) - personally I prefer the later.
+
 # Design Systems
 There are a ton of ways to document the various things that can go in to the design process.  I highly recommend [Atomic Design](http://atomicdesign.bradfrost.com/) by Brad Frost for an overview of what tools you should be looking at. Even if you use a framework (Bootstrap, Foundation, etc) consider using something like [Pattern Lab](http://patternlab.io/) to document the portions of the framework your system uses and provide a representation of the components in your system in a Visual Regression Test-able way.
 
