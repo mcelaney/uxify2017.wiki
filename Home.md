@@ -2,7 +2,7 @@
 I've been on teams which have used [Monetate](http://www.monetate.com/) and [Optimizely](https://www.optimizely.com/) - personally I prefer the later.
 
 # Automated User Acceptance Testing
-This is going to vary widely based on your technical environment - but most tools I've used were just using (Selenium)[http://www.seleniumhq.org] under the hood. Testing workflows against a fully populated database is important to find bottlenecks - and load testing using a tool like (Netling)[https://github.com/hallatore/Netling] can go a long way to letting you know where the interface will break down from a performance perspective.
+This is going to vary widely based on your technical environment - but most tools I've used were just using [Selenium](http://www.seleniumhq.org) under the hood. Testing workflows against a fully populated database is important to find bottlenecks - and load testing using a tool like [Netling](https://github.com/hallatore/Netling) can go a long way to letting you know where the interface will break down from a performance perspective.
 
 # Design Systems
 There are a ton of ways to document the various things that can go in to the design process.  I highly recommend [Atomic Design](http://atomicdesign.bradfrost.com/) by Brad Frost for an overview of what tools you should be looking at. Even if you use a framework (Bootstrap, Foundation, etc) consider using something like [Pattern Lab](http://patternlab.io/) to document the portions of the framework your system uses and provide a representation of the components in your system in a Visual Regression Test-able way.
